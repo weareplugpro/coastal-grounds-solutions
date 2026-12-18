@@ -46,7 +46,7 @@ node scripts/build.mjs && npx serve dist
 | File | What it controls |
 |---|---|
 | `content/business.json` | Phone number and opening/closing time, everywhere: page text, call/text buttons, schema data, form fallback |
-| `content/home.json` | Homepage hero: small line, headline, green ending, sentence under it |
+| `content/home.json` | Homepage hero: small line, headline, orange ending, sentence under it |
 | `content/work-photos.json` | The 6 "latest work" photos and captions (homepage + About). First one is the big tile |
 | `content/reviews.json` | Google review cards (homepage, About, Services) |
 

@@ -44,9 +44,9 @@ content:
         type: string
         required: true
       - name: hero_highlight
-        label: Headline ending (green part)
+        label: Headline ending (orange part)
         type: string
-        description: "Shown in green right after the white part. Can be left empty."
+        description: "Shown in orange right after the white part. Can be left empty."
       - name: hero_subheadline
         label: Sentence under the headline
         type: text
